@@ -1,0 +1,4 @@
+maya@bluebird-books.example
+grace@lakeside-reads.example
+long.ago@optedout.example
+new.contact@example.com
