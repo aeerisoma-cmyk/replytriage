@@ -2,7 +2,7 @@
 
 Sort the replies to your outreach email, and never email someone who said stop.
 
-![replytriage demo](docs/demo.png)
+![replytriage demo](docs/15-demo.png)
 
 You send a launch email, a review-copy offer or a cold pitch. Replies come back mixed: real interest, review requests, polite no's, "unsubscribe", bounces, auto-replies. `replytriage` reads them, puts each in one bucket, and keeps a plain-text suppression list so opt-outs and dead addresses are not contacted again.
 
