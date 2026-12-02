@@ -1,0 +1,25 @@
+id,from,subject,category,confidence,source,already_suppressed,suppress_address
+m01,maya@bluebird-books.example,Re: A guide to downsizing a family home,interested,0.9,rules,False,
+m02,dan@harbor-reads.example,Re: A guide to downsizing a family home,review_copy,0.96,rules,False,
+m03,priya.n@quietshelf.example,Re: new guide,review_copy,0.96,rules,False,
+m04,lena@oakleaf-library.example,Re: new guide,interested,0.85,rules,False,
+m05,tom.h@cedar-media.example,Re: new guide,declined,0.95,rules,False,
+m06,jo@fernhill.example,Re: new guide,declined,0.92,rules,False,
+m07,sam@pinewood.example,Re: new guide,declined,0.92,rules,False,
+m08,grace@lakeside-reads.example,Re: new guide,opt_out,0.98,rules,False,grace@lakeside-reads.example
+m09,omar@sunrise-reviews.example,Re: new guide,opt_out,0.97,rules,False,omar@sunrise-reviews.example
+m10,legal@marlow-group.example,Re: new guide,opt_out,0.97,rules,False,legal@marlow-group.example
+m11,nina@tidyhome.example,RE: new guide,opt_out,0.98,rules,False,nina@tidyhome.example
+m12,mailer-daemon@mail.samplepress.example,Undelivered Mail Returned to Sender,bounce,0.99,rules,False,old.address@closedshop.example
+m13,postmaster@bigcorp.example,Delivery Status Notification (Failure),bounce,0.99,rules,False,jlee@bigcorp.example
+m14,hana@bookmoth.example,Automatic reply: A guide to downsizing,out_of_office,0.97,rules,False,
+m15,ravi@paperlane.example,Out of Office,out_of_office,0.97,rules,False,
+m16,kim@cobaltpress.example,Re: new guide,other,0.3,rules,False,
+m17,ed@greenroom.example,Re: new guide,other,0.3,rules,False,
+m18,sofia@lumen-blog.example,Re: A guide to downsizing,interested,0.9,rules,False,
+m19,greg@willowbrook.example,Re: new guide,declined,0.92,rules,False,
+m20,amy@northwind-reads.example,Re: new guide,review_copy,0.92,rules,False,
+m21,zed@hackerhill.example,Re: new guide,other,0.3,rules,False,
+m22,bea@slowreads.example,Re: new guide,declined,0.88,rules,False,
+m23,carl@islandpress.example,Re: new guide,out_of_office,0.96,rules,False,
+m24,lou@ridgeview.example,Re: new guide,opt_out,0.98,rules,False,lou@ridgeview.example

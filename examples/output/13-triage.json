@@ -1,0 +1,333 @@
+[
+  {
+    "id": "m01",
+    "from": "maya@bluebird-books.example",
+    "subject": "Re: A guide to downsizing a family home",
+    "category": "interested",
+    "confidence": 0.9,
+    "reasons": [
+      "sounds great",
+      "tell me more"
+    ],
+    "source": "rules",
+    "already_suppressed": false,
+    "suppress_address": null
+  },
+  {
+    "id": "m02",
+    "from": "dan@harbor-reads.example",
+    "subject": "Re: A guide to downsizing a family home",
+    "category": "review_copy",
+    "confidence": 0.96,
+    "reasons": [
+      "review copy"
+    ],
+    "source": "rules",
+    "already_suppressed": false,
+    "suppress_address": null
+  },
+  {
+    "id": "m03",
+    "from": "priya.n@quietshelf.example",
+    "subject": "Re: new guide",
+    "category": "review_copy",
+    "confidence": 0.96,
+    "reasons": [
+      "advance copy"
+    ],
+    "source": "rules",
+    "already_suppressed": false,
+    "suppress_address": null
+  },
+  {
+    "id": "m04",
+    "from": "lena@oakleaf-library.example",
+    "subject": "Re: new guide",
+    "category": "interested",
+    "confidence": 0.85,
+    "reasons": [
+      "Let's schedule",
+      "rates"
+    ],
+    "source": "rules",
+    "already_suppressed": false,
+    "suppress_address": null
+  },
+  {
+    "id": "m05",
+    "from": "tom.h@cedar-media.example",
+    "subject": "Re: new guide",
+    "category": "declined",
+    "confidence": 0.95,
+    "reasons": [
+      "Not interested"
+    ],
+    "source": "rules",
+    "already_suppressed": false,
+    "suppress_address": null
+  },
+  {
+    "id": "m06",
+    "from": "jo@fernhill.example",
+    "subject": "Re: new guide",
+    "category": "declined",
+    "confidence": 0.92,
+    "reasons": [
+      "No thanks",
+      "no budget",
+      "already work with"
+    ],
+    "source": "rules",
+    "already_suppressed": false,
+    "suppress_address": null
+  },
+  {
+    "id": "m07",
+    "from": "sam@pinewood.example",
+    "subject": "Re: new guide",
+    "category": "declined",
+    "confidence": 0.92,
+    "reasons": [
+      "I'll pass",
+      "not taking on"
+    ],
+    "source": "rules",
+    "already_suppressed": false,
+    "suppress_address": null
+  },
+  {
+    "id": "m08",
+    "from": "grace@lakeside-reads.example",
+    "subject": "Re: new guide",
+    "category": "opt_out",
+    "confidence": 0.98,
+    "reasons": [
+      "remove me from your mailing list"
+    ],
+    "source": "rules",
+    "already_suppressed": false,
+    "suppress_address": "grace@lakeside-reads.example"
+  },
+  {
+    "id": "m09",
+    "from": "omar@sunrise-reviews.example",
+    "subject": "Re: new guide",
+    "category": "opt_out",
+    "confidence": 0.97,
+    "reasons": [
+      "Stop emailing"
+    ],
+    "source": "rules",
+    "already_suppressed": false,
+    "suppress_address": "omar@sunrise-reviews.example"
+  },
+  {
+    "id": "m10",
+    "from": "legal@marlow-group.example",
+    "subject": "Re: new guide",
+    "category": "opt_out",
+    "confidence": 0.97,
+    "reasons": [
+      "do not contact us",
+      "Delete my details"
+    ],
+    "source": "rules",
+    "already_suppressed": false,
+    "suppress_address": "legal@marlow-group.example"
+  },
+  {
+    "id": "m11",
+    "from": "nina@tidyhome.example",
+    "subject": "RE: new guide",
+    "category": "opt_out",
+    "confidence": 0.98,
+    "reasons": [
+      "Unsubscribe"
+    ],
+    "source": "rules",
+    "already_suppressed": false,
+    "suppress_address": "nina@tidyhome.example"
+  },
+  {
+    "id": "m12",
+    "from": "mailer-daemon@mail.samplepress.example",
+    "subject": "Undelivered Mail Returned to Sender",
+    "category": "bounce",
+    "confidence": 0.99,
+    "reasons": [
+      "Undelivered",
+      "User unknown",
+      "5.1.1",
+      "sender mailer-daemon@mail.samplepress.example"
+    ],
+    "source": "rules",
+    "already_suppressed": false,
+    "suppress_address": "old.address@closedshop.example"
+  },
+  {
+    "id": "m13",
+    "from": "postmaster@bigcorp.example",
+    "subject": "Delivery Status Notification (Failure)",
+    "category": "bounce",
+    "confidence": 0.99,
+    "reasons": [
+      "Delivery Status Notification",
+      "address does not exist",
+      "was not delivered",
+      "sender postmaster@bigcorp.example"
+    ],
+    "source": "rules",
+    "already_suppressed": false,
+    "suppress_address": "jlee@bigcorp.example"
+  },
+  {
+    "id": "m14",
+    "from": "hana@bookmoth.example",
+    "subject": "Automatic reply: A guide to downsizing",
+    "category": "out_of_office",
+    "confidence": 0.97,
+    "reasons": [
+      "out of the office",
+      "Automatic reply",
+      "limited access to email",
+      "auto-reply header"
+    ],
+    "source": "rules",
+    "already_suppressed": false,
+    "suppress_address": null
+  },
+  {
+    "id": "m15",
+    "from": "ravi@paperlane.example",
+    "subject": "Out of Office",
+    "category": "out_of_office",
+    "confidence": 0.97,
+    "reasons": [
+      "Out of Office",
+      "on annual leave"
+    ],
+    "source": "rules",
+    "already_suppressed": false,
+    "suppress_address": null
+  },
+  {
+    "id": "m16",
+    "from": "kim@cobaltpress.example",
+    "subject": "Re: new guide",
+    "category": "other",
+    "confidence": 0.3,
+    "reasons": [
+      "no rule matched"
+    ],
+    "source": "rules",
+    "already_suppressed": false,
+    "suppress_address": null
+  },
+  {
+    "id": "m17",
+    "from": "ed@greenroom.example",
+    "subject": "Re: new guide",
+    "category": "other",
+    "confidence": 0.3,
+    "reasons": [
+      "no rule matched"
+    ],
+    "source": "rules",
+    "already_suppressed": false,
+    "suppress_address": null
+  },
+  {
+    "id": "m18",
+    "from": "sofia@lumen-blog.example",
+    "subject": "Re: A guide to downsizing",
+    "category": "interested",
+    "confidence": 0.9,
+    "reasons": [
+      "I'm very interested",
+      "pricing"
+    ],
+    "source": "rules",
+    "already_suppressed": false,
+    "suppress_address": null
+  },
+  {
+    "id": "m19",
+    "from": "greg@willowbrook.example",
+    "subject": "Re: new guide",
+    "category": "declined",
+    "confidence": 0.92,
+    "reasons": [
+      "Not for me"
+    ],
+    "source": "rules",
+    "already_suppressed": false,
+    "suppress_address": null
+  },
+  {
+    "id": "m20",
+    "from": "amy@northwind-reads.example",
+    "subject": "Re: new guide",
+    "category": "review_copy",
+    "confidence": 0.92,
+    "reasons": [
+      "Could I get a copy",
+      "Happy to review"
+    ],
+    "source": "rules",
+    "already_suppressed": false,
+    "suppress_address": null
+  },
+  {
+    "id": "m21",
+    "from": "zed@hackerhill.example",
+    "subject": "Re: new guide",
+    "category": "other",
+    "confidence": 0.3,
+    "reasons": [
+      "no rule matched"
+    ],
+    "source": "rules",
+    "already_suppressed": false,
+    "suppress_address": null
+  },
+  {
+    "id": "m22",
+    "from": "bea@slowreads.example",
+    "subject": "Re: new guide",
+    "category": "declined",
+    "confidence": 0.88,
+    "reasons": [
+      "not a good time"
+    ],
+    "source": "rules",
+    "already_suppressed": false,
+    "suppress_address": null
+  },
+  {
+    "id": "m23",
+    "from": "carl@islandpress.example",
+    "subject": "Re: new guide",
+    "category": "out_of_office",
+    "confidence": 0.96,
+    "reasons": [
+      "Auto-reply"
+    ],
+    "source": "rules",
+    "already_suppressed": false,
+    "suppress_address": null
+  },
+  {
+    "id": "m24",
+    "from": "lou@ridgeview.example",
+    "subject": "Re: new guide",
+    "category": "opt_out",
+    "confidence": 0.98,
+    "reasons": [
+      "Unsubscribe",
+      "Stop sending"
+    ],
+    "source": "rules",
+    "already_suppressed": false,
+    "suppress_address": "lou@ridgeview.example"
+  }
+]
