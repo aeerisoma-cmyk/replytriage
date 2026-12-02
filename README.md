@@ -6,7 +6,7 @@ Sort the replies to your outreach email, and never email someone who said stop.
 
 You send a launch email, a review-copy offer or a cold pitch. Replies come back mixed: real interest, review requests, polite no's, "unsubscribe", bounces, auto-replies. `replytriage` reads them, puts each in one bucket, and keeps a plain-text suppression list so opt-outs and dead addresses are not contacted again.
 
-- No dependencies. Python 3.9+ standard library only.
+- No dependencies. Python 3.10+ standard library only.
 - Rules first, so results are predictable and free. An LLM is optional and only sees what the rules could not place.
 - Opt-outs and bounces are rule-only on purpose. A model can never add or remove anyone from your suppression list.
 - Runs on a `.jsonl` file or a folder of `.eml` files.
@@ -87,7 +87,7 @@ Rules stay in charge:
 python -m unittest discover -s tests -v
 ```
 
-22 tests cover the rules, bounce address extraction, the suppression file, the LLM guard rails and the CLI end to end. CI runs them on Python 3.9 and 3.12.
+22 tests cover the rules, bounce address extraction, the suppression file, the LLM guard rails and the CLI end to end. CI runs them on Python 3.10 and 3.12.
 
 ## License
 
