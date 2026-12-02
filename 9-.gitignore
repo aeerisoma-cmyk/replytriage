@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+triage-out/
+suppression.txt
+.env
+*.key
